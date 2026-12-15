@@ -1,8 +1,6 @@
 # Kareem Pascal
 
-Software and machine-learning engineer. I like taking a project past "it runs"
-to "it's measured, tested and explained", which means finding the leak, the
-silent failure or the wrong baseline and then fixing it.
+AI Specialist | OT/IT Cybersecurity Engineer
 
 ## Projects
 
