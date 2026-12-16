@@ -14,11 +14,16 @@ AI Specialist | OT/IT Cybersecurity Engineer
 | [**PawPrint**](https://github.com/KareemPascal/pawprint-breed-classifier) | VGG16 vs DenseNet121 vs Swin-T on 37 pet breeds | Swin-T 93.5% with 73× fewer trainable parameters; McNemar tests instead of eyeballing accuracy |
 | [**RecallNet**](https://github.com/KareemPascal/hopfield-rbm-cifar10) | Do Hopfield memory layers help a CNN? Six models on CIFAR-10 | Added the missing baseline and McNemar tests: the "best" memory layer (+0.8 pts) is not significant (p = 0.069) |
 | [**BuySignal**](https://github.com/KareemPascal/buysignal-purchase-prediction) | Purchase-intent prediction from web sessions | Found that SMOTE-before-CV inflated Random Forest AUC (0.978 → 0.927 when fixed) |
+| [**BinWise**](https://github.com/KareemPascal/binwise-packing-optimizer) | Exact search vs a grouping genetic algorithm for bin packing | Proves optimal packings up to 60 items; found that the original crossover duplicated every item, so it never evolved |
 | [**PulseCast**](https://github.com/KareemPascal/pulsecast-rmi-pubsub) | Topic-based publish/subscribe over Java RMI | Dead-subscriber eviction, no lock held during remote calls, end-to-end RMI test |
+| [**SkyLedger**](https://github.com/KareemPascal/skyledger-airline-booking) | Event-sourced airline booking desk in plain Java | Crash-safe checksummed journal; state rebuilt by replay; no runtime dependencies |
+| [**DriveDesk**](https://github.com/KareemPascal/drivedesk-car-rental) | Java Swing + SQLite car rental app | 16 simultaneous bookings, exactly one wins; PBKDF2 passwords; permissions checked in the service layer |
 | [**Dodgem AI**](https://github.com/KareemPascal/dodgem-alphabeta-ai) | C++20 board game with a minimax + alpha-beta AI and an SFML GUI | CMake build, unit tests |
+| [**The Last Vaccine**](https://github.com/KareemPascal/last-vaccine-unity-platformer) | C# gameplay code of a four-level Unity platformer | 76 per-level scripts merged into 26; engine-free, unit-tested game rules |
 
 **Languages & tools:** Python, PyTorch, scikit-learn, LangGraph, YOLOv8 ·
-JavaScript/React, Firebase · Dart/Flutter · Java · C++ · Git, CMake, Maven
+JavaScript/React, Firebase · Dart/Flutter · Java, SQLite · C++ ·
+C#, Unity · Git, CMake, Maven
 
 ---
 
